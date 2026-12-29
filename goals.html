@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Goals - Bloom</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="goals">
+  <div class="container">
+    <div class="topbar"><a href="dashboard.html">&larr; Dashboard</a><strong>Goals</strong></div>
+    <form id="addForm">
+      <label for="text">Goal</label>
+      <input type="text" id="text" required>
+      <label for="deadline">Deadline (optional)</label>
+      <input type="date" id="deadline">
+      <button class="btn" type="submit">Add goal</button>
+    </form>
+    <ul class="list" id="list"></ul>
+    <p class="muted" id="empty" style="margin-top:24px;" hidden>No goals yet. Add one above.</p>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

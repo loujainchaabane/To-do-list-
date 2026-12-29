@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign up or log in - Bloom</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="auth">
+  <div class="container narrow">
+    <h1>Sign up or log in</h1>
+    <p>New here? Fill in the form to create an account. Returning? Enter the same name, birthday and password.</p>
+    <p class="error" id="error" hidden></p>
+    <form id="authForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" required>
+      <label for="birthdate">Birthday</label>
+      <input type="date" id="birthdate" required>
+      <label for="password">Password</label>
+      <input type="password" id="password" required>
+      <button class="btn" type="submit">Continue</button>
+    </form>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

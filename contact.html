@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact - Bloom</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+  <div class="container">
+    <div class="topbar"><a href="dashboard.html">&larr; Dashboard</a><strong>Contact</strong></div>
+    <p class="success" id="sent" hidden>Thanks, your message has been sent.</p>
+    <form id="contactForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" required>
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+      <label for="message">Message</label>
+      <textarea id="message" rows="5" required></textarea>
+      <button class="btn" type="submit">Send message</button>
+    </form>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
